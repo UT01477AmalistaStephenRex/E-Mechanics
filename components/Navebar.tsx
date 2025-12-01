@@ -65,7 +65,7 @@ export default function Navbar() {
               Collections
             </Link>
             <Link
-              href="/myaccount"
+              href="/login"
               className="text-sm font-medium text-white hover:text-gray-200 transition-colors"
             >
               My Account
